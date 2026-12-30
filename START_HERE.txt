@@ -1,7 +1,7 @@
 SOLUM BUYING SIGNAL ENGINE v0.5.2
 Prepared by Oghenemaga Emmanuel
 
-1. Extract the ZIP. Open the solum-prospect-engine folder in Codex or Claude Code.
+1. Clone the repository or download and extract its ZIP. Open the resulting folder in Codex or Claude Code.
 2. Ask: "Install this skill for the assistant I am using and run first-time setup."
    Terminal alternative: python3 install.py --agent codex OR python3 install.py --agent claude
    For both assistants: python3 install.py --agent both
