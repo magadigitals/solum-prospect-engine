@@ -1,0 +1,11 @@
+SOLUM BUYING SIGNAL ENGINE v0.5.2
+Prepared by Oghenemaga Emmanuel
+
+1. Extract the ZIP. Open the solum-prospect-engine folder in Codex or Claude Code.
+2. Ask: "Install this skill for the assistant I am using and run first-time setup."
+   Terminal alternative: python3 install.py --agent codex OR python3 install.py --agent claude
+   For both assistants: python3 install.py --agent both
+3. Restart the assistant if needed. Ask: "Use solum-prospect-engine to find 10 ABA practices in Arizona that accept insurance."
+   Claude Code shortcut: /solum-prospect-engine Find 10 ABA practices in Arizona that accept insurance.
+
+Python 3.9+ required. Same local workspace and deduplication history for both assistants. Use your existing approved enrichment provider. No credits or network calls during setup.

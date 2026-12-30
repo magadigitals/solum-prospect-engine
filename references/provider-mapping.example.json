@@ -1,0 +1,13 @@
+{
+  "columns": {
+    "domain": "Company Website",
+    "first_name": "First Name",
+    "last_name": "Last Name",
+    "title": "Job Title",
+    "email": "Work Email",
+    "email_status": "Email Verification Status",
+    "linkedin": "LinkedIn URL"
+  },
+  "defaults": {"source": "Approved provider export; adapt to the actual provider and export date"},
+  "status_map": {"verified": "provider_valid", "valid": "provider_valid", "catch-all": "catch_all", "invalid": "invalid"}
+}

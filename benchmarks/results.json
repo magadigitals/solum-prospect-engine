@@ -1,0 +1,68 @@
+{
+  "run_date": "2026-12-30",
+  "live_registry_benchmarks": [
+    {
+      "requested_count": 1000,
+      "exported": 1000,
+      "shortfall": 0,
+      "stage": "candidate",
+      "elapsed_seconds": 5.86,
+      "registry_queries": 8,
+      "raw_registry_records": 1600,
+      "source_errors": [],
+      "api_windows_capped": []
+    },
+    {
+      "requested_count": 5000,
+      "exported": 5000,
+      "shortfall": 0,
+      "stage": "candidate",
+      "elapsed_seconds": 22.15,
+      "registry_queries": 36,
+      "raw_registry_records": 6642,
+      "source_errors": [],
+      "api_windows_capped": []
+    },
+    {
+      "requested_count": 10000,
+      "exported": 10000,
+      "shortfall": 0,
+      "stage": "candidate",
+      "elapsed_seconds": 68.09,
+      "registry_queries": 141,
+      "raw_registry_records": 15779,
+      "source_errors": [],
+      "api_windows_capped": [
+        "CA:Behavior Analyst",
+        "TX:Behavior Analyst",
+        "FL:Behavior Analyst",
+        "NY:Behavior Analyst",
+        "NJ:Behavior Analyst"
+      ]
+    }
+  ],
+  "combined_distinct_normalized_account_names": 16000,
+  "overlap": 0,
+  "live_contact_ready_fixture": {
+    "requested": 29,
+    "exported": 29,
+    "shortfall": 0,
+    "input": "50 reviewed ABA organizations; refreshed named work contacts, provider-reported/independent verification retained in audit"
+  },
+  "live_payer_qualification": {
+    "requested": 1,
+    "exported": 1,
+    "elapsed_seconds": 7.4,
+    "provider": "Optum public FHIR"
+  },
+  "regression": {
+    "tests_passed": 45,
+    "tests_failed": 0,
+    "fixture_load_test_contact_ready": [
+      1000,
+      5000,
+      10000
+    ],
+    "fixture_only": true
+  }
+}

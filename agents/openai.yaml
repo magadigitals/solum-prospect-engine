@@ -1,0 +1,4 @@
+interface:
+  display_name: "Solum Buying Signal Engine"
+  short_description: "Find qualified buyers with defensible reasons to approach"
+  default_prompt: "Find a new prioritized batch of qualified outpatient practices, identify and enrich a ranked buying group per account, and give a concise evidence-based reason to approach each. Export only; no outreach or CRM management."

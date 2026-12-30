@@ -1,0 +1,30 @@
+{
+  "synthetic_only": true,
+  "fixture_accounts": 16000,
+  "fixture_seconds": 4.818,
+  "batches": [
+    {
+      "requested": 1000,
+      "exported_accounts": 1000,
+      "contacts": 3000,
+      "export_seconds": 8.553,
+      "overlap": 0
+    },
+    {
+      "requested": 5000,
+      "exported_accounts": 5000,
+      "contacts": 15000,
+      "export_seconds": 8.801,
+      "overlap": 0
+    },
+    {
+      "requested": 10000,
+      "exported_accounts": 10000,
+      "contacts": 30000,
+      "export_seconds": 9.028,
+      "overlap": 0
+    }
+  ],
+  "unique_planned": 16000,
+  "unique_contacts": 48000
+}
